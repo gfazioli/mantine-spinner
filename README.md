@@ -1,6 +1,6 @@
 # Mantine Spinner Component
 
-<img alt="mantine Spinner" src="https://github.com/gfazioli/mantine-spinner/blob/master/logo.jpeg" />
+<img alt="mantine Spinner" src="https://mantine-extensions.vercel.app/images/mantine-spinner.jpeg" />
 
 <div align="center">
   
@@ -124,6 +124,3 @@ Open source thrives when those who benefit can give back—even a small monthly 
 Your help truly matters.
 
 💚 [Become a sponsor](https://github.com/sponsors/gfazioli?o=esc) today and help me keep this project reliable, up‑to‑date, and growing for everyone.
-
----
-https://github.com/user-attachments/assets/2401bfe1-e829-4057-a654-7d0a895a9605
