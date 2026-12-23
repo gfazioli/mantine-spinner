@@ -50,6 +50,12 @@ To avoid hydration mismatches in SSR environments, the spinner renders exclusive
 > → [Demo and Documentation](https://gfazioli.github.io/mantine-spinner/) → [More Mantine Components](https://mantine-extensions.vercel.app/)
 
 
+## Video tutorial
+
+[![Add a loading spinner to your page | Mantine Extensions Tutorial 25](https://i.ytimg.com/vi/BAgG7WFLHLE/maxresdefault.jpg)](https://www.youtube.com/watch?v=BAgG7WFLHLE)
+
+**Add a loading spinner to your page** (2:24): install Spinner, show it while a city bike is being unlocked, give the wait a place with a fixed height so that the button stays still, shape the ring with segments, thickness and the trail variant, put the number of the bike in the middle, say the wait in words for everyone, follow the setting for less motion, and see when the Loader of Mantine is enough. More in the [Mantine Extensions Tutorials](https://www.youtube.com/playlist?list=PLdYqZHmBU1Bk) playlist.
+
 ## Installation
 
 ```sh
