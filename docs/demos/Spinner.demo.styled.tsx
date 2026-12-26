@@ -15,6 +15,7 @@ function Demo() {
 const code = `
 import { Spinner } from "@gfazioli/mantine-spinner";
 import classes from './Spinner.module.css';
+import { Group } from '@mantine/core';
 
 function Demo() {
   return (
