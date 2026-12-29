@@ -1,6 +1,6 @@
 __turbopack_load_page_chunks__("/_app", [
   "static/chunks/099hsbto33jco.js",
-  "static/chunks/2k0su0bj16je5.js",
+  "static/chunks/32wr7l78c_2jl.js",
   "static/chunks/2mp8tcff4m357.js",
   "static/chunks/0u4rucsyz04to.js",
   "static/chunks/2p9q5v6efb3by.js",
